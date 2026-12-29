@@ -451,7 +451,7 @@ Each browser supports a different set of CSS properties inside the console, so l
 kong.sole collects nothing: no network requests, no cookies, no analytics and no telemetry. It only prints to your own console.
 
 - `kong.copy()` writes to your clipboard and `kong.image(url)` makes the browser fetch the URL you pass, but only when you call them.
-- The landing page is static and its playground runs locally. It saves your theme choice in `localStorage` (`kong-theme`) and loads fonts from Google Fonts, so Google sees your IP address when the page loads.
+- The landing page is static and its playground runs locally. It saves your theme choice in `localStorage` (`kong-theme`) and counts visits with Cloudflare Web Analytics, which sees your IP address when the page loads and uses no cookies.
 - Installing from a CDN (jsDelivr, unpkg) means that CDN sees the request. To avoid third parties, install from npm and bundle it.
 
 The landing has the same notice in a Privacy dialog (footer link, or `#privacy` in the URL).
